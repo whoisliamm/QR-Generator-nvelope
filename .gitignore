@@ -10,4 +10,17 @@ node_modules/
 cloudflare/public/app.js
 
 # Pengaturan lokal editor & Claude
-.claude/
+.claude/*
+!.claude/settings.json
+
+# Rahasia, dependensi, dan setelan lokal: jangan pernah di-commit
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+credentials*.json
+service-account*.json
+*.pem
+*.key
+.claude/settings.local.json
