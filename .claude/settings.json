@@ -5,7 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "git -C \"$CLAUDE_PROJECT_DIR\" config user.name \"whoisliamm\" && git -C \"$CLAUDE_PROJECT_DIR\" config user.email \"346744323+whoisliamm@users.noreply.github.com\"",
+            "command": "git -C \"$CLAUDE_PROJECT_DIR\" config user.name \"whoisliamm\" && git -C \"$CLAUDE_PROJECT_DIR\" config user.email \"346744323+whoisliamm@users.noreply.github.com\" && if [ \"$CLAUDE_CODE_REMOTE\" = \"true\" ]; then git -C \"$CLAUDE_PROJECT_DIR\" config commit.gpgsign false && git -C \"$CLAUDE_PROJECT_DIR\" config tag.gpgsign false; fi",
             "timeout": 10
           }
         ]
